@@ -22,20 +22,24 @@ function Hero() {
           </h1>
 
           <p className="text-blue-600 font-medium text-xl mb-4">
-            Senior Software QA Engineer · 8 Years Experience
+            Software QA Engineer · 8 Years Experience
           </p>
 
           <p className="text-gray-500 text-base leading-relaxed max-w-xl mb-6">
-  Software quality assurance professional with 8 years of experience
-  across diverse industries and domains. Skilled in manual testing,
-  test automation, API testing and mobile testing. Holder of two
-  Bachelor's degrees — BSc (Hons) in Information Technology from SLIIT,
-  Sri Lanka and BBA in Computer Application from HAMK University of
-  Applied Sciences, Finland (2026). During my studies at HAMK, gained hands-on experience in React, 
-React Native, Node.js, Express and MongoDB through real world projects, 
-and strengthened test automation skills with Robot Framework and Python. Open to both
-  QA Engineer and Junior Software Engineer opportunities in Finland.
-        </p>
+  Software quality assurance professional with 8 years of experience across 
+  diverse industries — finance, sports technology, ride-hailing and travel. 
+  Skilled in functional, regression, end-to-end, API, database, integration 
+  and mobile testing, with hands-on experience in microservices and 
+  event-driven architectures. Familiar with AI-assisted development tools 
+  including Claude, GitHub Copilot and ChatGPT. Holder of two Bachelor's 
+  degrees — BSc (Hons) in IT from SLIIT, Sri Lanka and BBA in Computer 
+  Application from HAMK, Finland (2026). During my studies at HAMK, gained 
+  hands-on experience in React, React Native, Node.js, Express and MongoDB, 
+  and strengthened test automation skills with Robot Framework and Python. 
+  ISTQB certified and Certified ScrumMaster. Based in Tampere with full 
+  right to work in Finland. Open to QA Engineer and Junior Software Engineer 
+  opportunities.
+</p>
   
 
           <div className="flex gap-3 flex-wrap mb-8">

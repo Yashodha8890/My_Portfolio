@@ -8,7 +8,7 @@ const companies = [
     totalDuration: '1 year 2 months',
     type: 'Project Based',
     color: 'border-blue-200',
-    summary: 'Worked as a Senior QA Engineer across two client products — AiScout (sports technology) and DreamSave (NGO mobile banking). Progressed to a remote engagement for the Singapore client, taking on broader ownership of test planning, automation and cross-platform quality.',
+    summary: 'Worked as a Senior QA Engineer across two client products — AiScout (sports technology) and DreamSave (NGO mobile banking). Progressed to a remote engagement for the Singapore branch, taking on broader ownership of test planning, automation and cross-platform quality.',
     highlights: [
       { icon: '📱', area: 'Mobile & Web', detail: 'Full lifecycle testing across Android, iOS and web platforms including UI revamp regression' },
       { icon: '🔄', area: 'Automation', detail: 'Built mobile automation test suite using WebdriverIO, TypeScript and Appium on real devices via BrowserStack' },
