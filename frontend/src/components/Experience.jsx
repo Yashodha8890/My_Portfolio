@@ -32,6 +32,7 @@ const companies = [
       },
     ],
   },
+  
   {
     company: 'Digital Mobility Solutions Lanka (PickMe)',
     location: 'Sri Lanka',

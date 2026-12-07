@@ -81,7 +81,7 @@ function Contact() {
                     rel="noopener noreferrer"
                     className="text-base text-blue-600 font-medium hover:text-blue-700"
                   >
-                    linkedin.com/in/yourprofile
+                    https://www.linkedin.com/in/yashodha-amarasinghe
                   </a>
                 </div>
               </div>
@@ -98,7 +98,7 @@ function Contact() {
                     rel="noopener noreferrer"
                     className="text-base text-blue-600 font-medium hover:text-blue-700"
                   >
-                    github.com/yourusername
+                    https://github.com/Yashodha8890
                   </a>
                 </div>
               </div>
