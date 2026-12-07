@@ -15,7 +15,9 @@ app.use(cors({
   origin: [
     'http://localhost:5173',
     'http://localhost:5174',
-    'https://my-portfolio-six-woad-16.vercel.app'
+    'https://my-portfolio-six-woad-16.vercel.app',
+    'https://yashodhaqa.dev',
+    'https://www.yashodhaqa.dev',
   ],
   methods: ['GET', 'POST'],
   credentials: true
