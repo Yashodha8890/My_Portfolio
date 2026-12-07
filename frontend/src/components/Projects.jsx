@@ -407,9 +407,7 @@ const industryProjects = [
     domain: 'Travel / B2B',
     description: 'A B2B hotel and travel reservation platform serving travel agents and operators globally. Bonotel handled hotel room creation, pricing, markups, discounts and availability management. For certain client integrations, the platform exposed bulk XML availability feeds via SOAP API.',
     tags: ['Web Testing', 'SoapUI', 'SOAP API', 'XML Verification', 'JIRA', 'UAT', 'Regression'],
-    storeLinks: [
-      { label: '🌐 bonotel.com', url: 'https://www.bonotel.com' },
-    ],
+    
     color: 'border-purple-200',
     badge: 'bg-purple-50 text-purple-600',
     emoji: '🏨',
