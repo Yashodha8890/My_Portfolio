@@ -3,7 +3,7 @@ import { useState } from 'react'
 const industryProjects = [
   {
     name: 'AiScout',
-    category: 'Project',
+    category: 'Product',
     type: 'Mobile App',
     company: 'Calcey Technologies',
     period: 'May 2022 – Jul 2023',
@@ -21,7 +21,7 @@ const industryProjects = [
   },
   {
     name: 'DreamSave & DreamSave Insights',
-    category: 'Project',
+    category: 'Product',
     type: 'Mobile + Web App',
     company: 'Calcey Technologies',
     period: 'May 2022 – Jan 2023',
@@ -61,7 +61,9 @@ const industryProjects = [
     domain: 'Travel / B2B',
     description: 'A B2B hotel and travel reservation platform serving travel agents and operators globally. Bonotel handled hotel room creation, pricing, markups, discounts and availability management. For certain client integrations, the platform exposed bulk XML availability feeds via SOAP API.',
     tags: ['Web Testing', 'SoapUI', 'SOAP API', 'XML Verification', 'JIRA', 'UAT', 'Regression'],
-    
+    storeLinks: [
+      { label: '🌐 bonotel.com', url: 'https://www.bonotel.com' },
+    ],
     color: 'border-purple-200',
     badge: 'bg-purple-50 text-purple-600',
     emoji: '🏨',
