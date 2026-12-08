@@ -175,6 +175,30 @@ const academicProjects = [
     badge: 'bg-red-50 text-green-600',
     color: 'border-red-100',
   },
+
+  {
+    name: 'Testing with Robot Framework - Jimms Website',
+    type: 'Assignment - Testing project',
+    period: '2024',
+    domain: 'Automation Testing',
+    description: 'UI test automation for Jimms.fi, a Finnish online computer store, built with Robot Framework and SeleniumLibrary on Chrome. The project covers manual test case design, automated end-to-end tests for key user flows, and regression testing against previously reported bugs. Set up as a reproducible Python virtual environment with pinned dependencies.',
+    techStack: ['Robot Framework', 'SeleniumLibrary', 'Selenium WebDriver', 'Python', 'Chrome', 'Git'],
+    highlights: [
+      '👤 My contribution:',
+      '• Set up an isolated Python 3.13 venv with pinned dependencies for reproducible test runs',
+      '• Restructured the project into tests/, docs/ and results/ and documented setup in the README',
+      '• Manual test case design and bug reporting',
+      '• Executed the test suite',
+      '• Updated the test case document with actual results and pass/fail status',
+      'Automated tests: category landing pages, product search, add-to-cart link and icon, adding a product to the cart,logo navigation to home page, user registration form, price filter and sorting',
+      'Element screenshots captured as test evidence, with HTML log and report generated on each run',      
+    ],
+    github: 'https://github.com/Yashodha8890/robot_framework_test_project_jimms_web',
+    thesis: null,
+    collaborative: true,
+    badge: 'bg-red-50 text-green-600',
+    color: 'border-red-100',
+  },
 ]
 
 function IndustryCard({ project }) {
